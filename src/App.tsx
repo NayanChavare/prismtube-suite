@@ -1,0 +1,30 @@
+import { Navbar } from './components/Navbar';
+import { Hero } from './components/Hero';
+import { AppSuiteCards } from './components/AppSuiteCards';
+import { IntegrationsStrip } from './components/IntegrationsStrip';
+import { ScreenshotGallery } from './components/ScreenshotGallery';
+import { FeatureBento } from './components/FeatureBento';
+import { DownloadSection } from './components/DownloadSection';
+import { Footer } from './components/Footer';
+import { useGitHubReleases } from './hooks/useGitHubReleases';
+
+export function App() {
+  const { releases } = useGitHubReleases();
+
+  return (
+    <div className="min-h-screen bg-black text-white">
+      <Navbar />
+      <main>
+        <Hero releases={releases} />
+        <AppSuiteCards releases={releases} />
+        <IntegrationsStrip />
+        <ScreenshotGallery />
+        <FeatureBento />
+        <DownloadSection releases={releases} />
+      </main>
+      <Footer />
+    </div>
+  );
+}
+
+export default App;
