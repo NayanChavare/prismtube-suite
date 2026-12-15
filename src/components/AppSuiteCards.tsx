@@ -30,7 +30,7 @@ export function AppSuiteCards({ releases }: AppSuiteCardsProps) {
           return (
             <article
               key={id}
-              className="liquid-glass group relative flex flex-col justify-between overflow-hidden rounded-3xl p-6 sm:p-8"
+              className="liquid-glass group relative flex min-w-0 flex-col justify-between overflow-hidden rounded-3xl p-6 sm:p-8"
             >
               {/* Subtle top-right glow matching app icon */}
               <div

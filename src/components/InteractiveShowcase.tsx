@@ -41,7 +41,7 @@ export function InteractiveShowcase() {
     <section className="mx-auto max-w-6xl px-5 py-14 sm:py-20">
       <div className="grid gap-6 lg:grid-cols-2">
         {/* Interactive Synced Lyrics & Player Engine Card */}
-        <div className="liquid-glass relative overflow-hidden rounded-[32px] p-6 sm:p-8">
+        <div className="liquid-glass relative min-w-0 overflow-hidden rounded-[32px] p-6 sm:p-8">
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -left-16 -top-16 size-72 rounded-full bg-amber-500/15 blur-3xl"
@@ -95,7 +95,7 @@ export function InteractiveShowcase() {
         </div>
 
         {/* Interactive Bit-Perfect Output & Crossfade Showcase */}
-        <div className="liquid-glass relative flex flex-col justify-between overflow-hidden rounded-[32px] p-6 sm:p-8">
+        <div className="liquid-glass relative flex min-w-0 flex-col justify-between overflow-hidden rounded-[32px] p-6 sm:p-8">
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -right-16 -bottom-16 size-72 rounded-full bg-sky-500/18 blur-3xl"

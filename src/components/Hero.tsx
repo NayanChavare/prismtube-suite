@@ -28,11 +28,11 @@ export function Hero({ releases }: HeroProps) {
     activeApp === 'music' ? './images/pt-watch.webp' : './images/ptm-home.webp';
 
   return (
-    <section className="relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-24">
+    <section className="relative overflow-x-clip pt-24 pb-14 sm:pt-36 sm:pb-24">
       {/* Dynamic ambient backdrop glow matching active app */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-28 left-1/2 h-[680px] w-[1080px] -translate-x-1/2 rounded-full blur-[140px] transition-all duration-700"
+        className="pointer-events-none absolute -top-28 left-1/2 h-[540px] w-[720px] -translate-x-1/2 rounded-full blur-[130px] transition-all duration-700 sm:h-[680px] sm:w-[1080px] sm:blur-[140px]"
         style={{
           background:
             activeApp === 'music'
@@ -41,15 +41,15 @@ export function Hero({ releases }: HeroProps) {
         }}
       />
 
-      <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 lg:grid-cols-[1.06fr_0.94fr] lg:gap-10">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-5 lg:grid-cols-[1.06fr_0.94fr] lg:gap-10">
         {/* Left copy */}
-        <div className="text-center lg:text-left">
-          <div className="liquid-glass-pill mb-6 inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-[12px] font-medium text-white/85">
-            <span className="inline-block size-2 rounded-full bg-rose-500 shadow-[0_0_12px_#FA2D48]" />
-            Open-Source Android Suite · GPLv3 · Ad-Free
+        <div className="min-w-0 text-center lg:text-left">
+          <div className="liquid-glass-pill mb-5 inline-flex max-w-full items-center gap-2 rounded-full px-3 py-1.5 text-[11px] font-medium text-white/85 sm:mb-6 sm:px-3.5 sm:text-[12px]">
+            <span className="inline-block size-2 shrink-0 rounded-full bg-rose-500 shadow-[0_0_12px_#FA2D48]" />
+            <span className="truncate">Open-Source Android Suite · GPLv3 · Ad-Free</span>
           </div>
 
-          <h1 className="text-4xl font-extrabold tracking-[-0.035em] text-white sm:text-6xl lg:text-[66px] lg:leading-[1.03]">
+          <h1 className="text-[34px] leading-[1.06] font-extrabold tracking-[-0.035em] text-white sm:text-6xl lg:text-[66px] lg:leading-[1.03]">
             Instant Stream.
             <br />
             <span
@@ -157,17 +157,17 @@ export function Hero({ releases }: HeroProps) {
         </div>
 
         {/* Right Dual Device Preview */}
-        <div className="relative mx-auto flex h-[500px] w-full max-w-[460px] items-center justify-center sm:h-[580px]">
+        <div className="relative mx-auto flex h-[380px] w-full max-w-[330px] min-w-0 items-center justify-center sm:h-[580px] sm:max-w-[460px]">
           {/* Soft ambient halo behind phones */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-12 rounded-full blur-[80px] transition-colors duration-700"
+            className="pointer-events-none absolute inset-10 rounded-full blur-[70px] transition-colors duration-700 sm:inset-12 sm:blur-[80px]"
             style={{ background: selected.glowColor }}
           />
 
           {/* Secondary tilted device behind */}
-          <div className="device-frame absolute left-2 top-10 w-[216px] -rotate-[6deg] rounded-[34px] p-2 opacity-90 transition-all duration-500 sm:left-2 sm:w-[254px] sm:rounded-[38px]">
-            <div className="overflow-hidden rounded-[26px] bg-black sm:rounded-[30px]">
+          <div className="device-frame absolute left-2 top-6 w-[162px] -rotate-[6deg] rounded-[26px] p-1.5 opacity-90 transition-all duration-500 sm:left-2 sm:top-10 sm:w-[254px] sm:rounded-[38px] sm:p-2">
+            <div className="overflow-hidden rounded-[20px] bg-black sm:rounded-[30px]">
               <img
                 src={secondaryScreen}
                 alt={
@@ -181,8 +181,8 @@ export function Hero({ releases }: HeroProps) {
           </div>
 
           {/* Primary floating device in front */}
-          <div className="device-frame animate-float-slow relative z-10 ml-14 w-[250px] rounded-[38px] p-2.5 sm:ml-20 sm:w-[294px] sm:rounded-[42px]">
-            <div className="overflow-hidden rounded-[29px] bg-black sm:rounded-[33px]">
+          <div className="device-frame animate-float-slow relative z-10 ml-16 w-[196px] rounded-[30px] p-2 sm:ml-20 sm:w-[294px] sm:rounded-[42px] sm:p-2.5">
+            <div className="overflow-hidden rounded-[22px] bg-black sm:rounded-[33px]">
               <img
                 src={primaryScreen}
                 alt={`${selected.name} live device screenshot`}

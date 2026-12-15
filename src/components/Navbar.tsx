@@ -3,25 +3,25 @@ import { GitHubIcon } from './GitHubIcon';
 
 export function Navbar() {
   return (
-    <header className="fixed inset-x-0 top-4 z-40 px-4">
+    <header className="fixed inset-x-0 top-3 z-40 px-3 sm:top-4 sm:px-4">
       <nav
         aria-label="Primary navigation"
-        className="liquid-glass mx-auto flex max-w-5xl items-center justify-between rounded-full px-3 py-2 sm:px-4"
+        className="liquid-glass mx-auto flex max-w-5xl items-center justify-between gap-2 rounded-full px-2.5 py-1.5 sm:px-4 sm:py-2"
       >
         <a
           href="#"
-          className="flex items-center gap-2.5 rounded-full px-2 py-1 text-sm font-semibold tracking-tight text-white transition-opacity hover:opacity-90"
+          className="flex shrink-0 items-center gap-2 rounded-full px-1 py-0.5 text-sm font-semibold tracking-tight text-white transition-opacity hover:opacity-90 sm:gap-2.5 sm:px-2 sm:py-1"
         >
-          <span className="flex -space-x-2">
+          <span className="flex shrink-0 -space-x-2">
             <img
               src="./images/prismtube-logo.png"
               alt="PrismTube icon"
-              className="size-7 rounded-[9px] ring-1 ring-white/20"
+              className="size-7 shrink-0 rounded-[9px] ring-1 ring-white/20"
             />
             <img
               src="./images/ptmusic-logo.png"
               alt="PT Music icon"
-              className="size-7 rounded-[9px] ring-1 ring-white/20"
+              className="size-7 shrink-0 rounded-[9px] ring-1 ring-white/20"
             />
           </span>
           <span className="hidden sm:inline">PrismTube</span>
@@ -31,18 +31,19 @@ export function Navbar() {
           </span>
         </a>
 
-        <div className="flex items-center gap-1 text-[13px] font-medium text-white/70 sm:gap-2">
+        <div className="flex min-w-0 items-center gap-0.5 text-xs font-medium text-white/75 sm:gap-2 sm:text-[13px]">
           <a
             href="#apps"
-            className="rounded-full px-3 py-1.5 transition-colors hover:bg-white/10 hover:text-white"
+            className="rounded-full px-2.5 py-1.5 transition-colors hover:bg-white/10 hover:text-white sm:px-3"
           >
             Apps
           </a>
           <a
             href="#gallery"
-            className="rounded-full px-3 py-1.5 transition-colors hover:bg-white/10 hover:text-white"
+            className="rounded-full px-2.5 py-1.5 transition-colors hover:bg-white/10 hover:text-white sm:px-3"
           >
-            Screenshots
+            <span className="sm:hidden">Screens</span>
+            <span className="hidden sm:inline">Screenshots</span>
           </a>
           <a
             href="#features"
@@ -52,7 +53,7 @@ export function Navbar() {
           </a>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <a
             href="https://github.com/NayanChavare"
             target="_blank"
@@ -65,7 +66,7 @@ export function Navbar() {
           </a>
           <a
             href="#download"
-            className="inline-flex h-9 items-center gap-1.5 rounded-full bg-white px-4 text-[13px] font-semibold text-black transition hover:bg-white/90 hover:shadow-[0_0_24px_rgba(255,255,255,0.3)]"
+            className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded-full bg-white px-3 text-xs font-semibold text-black transition hover:bg-white/90 hover:shadow-[0_0_24px_rgba(255,255,255,0.3)] sm:h-9 sm:px-4 sm:text-[13px]"
           >
             <Download className="size-3.5" />
             Download
