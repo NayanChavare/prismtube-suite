@@ -6,7 +6,7 @@ import {
   AudioLines,
   Cast,
   Car,
-  PictureInPicture2,
+  LayoutGrid,
   HardDrive,
   FolderSync,
 } from 'lucide-react';
@@ -20,7 +20,7 @@ const ICONS = [
   AudioLines,
   Cast,
   Car,
-  PictureInPicture2,
+  LayoutGrid,
   HardDrive,
   FolderSync,
 ];
@@ -34,7 +34,7 @@ export function IntegrationsStrip() {
         </h2>
         <p className="mx-auto mt-3 max-w-2xl text-sm text-white/60 sm:text-base">
           Morphe stream spoofing, exclusive USB DAC output, 7-band EQ, Dolby Atmos, Google Cast,
-          Android Auto, Picture-in-Picture, and Drive + WebDAV backup — zero bloatware.
+          Android Auto, home widgets, Google Drive backup, and WebDAV + SMB shares.
         </p>
       </div>
 

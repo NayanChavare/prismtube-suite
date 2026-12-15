@@ -204,7 +204,7 @@ export function Hero({ releases }: HeroProps) {
                 {activeApp === 'music' ? 'USB Direct · 32-bit Float' : 'Morphe TV_SABR · Ad-Free'}
               </div>
               <div className="text-[10px] text-white/55">
-                {activeApp === 'music' ? 'Gapless + Synced Lyrics' : 'Auto-PiP & Background Play'}
+                {activeApp === 'music' ? 'Crossfade + Synced Lyrics' : 'Auto-PiP & Background Play'}
               </div>
             </div>
           </div>

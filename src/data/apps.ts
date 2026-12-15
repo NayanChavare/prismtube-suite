@@ -89,7 +89,7 @@ export const APPS: Record<AppId, AppDefinition> = {
     packageName: 'com.prismtube.music',
     tagline: 'Apple-Music-Inspired Streaming',
     description:
-      'A clean, frosted-glass YouTube Music client featuring word-synced lyrics, gapless crossfade, Automix, bit-perfect USB DAC output, dynamic EQ, Android Auto, and Replay cards.',
+      'A clean, frosted-glass YouTube Music client featuring word-synced lyrics, gapless crossfade, bit-perfect USB DAC output, dynamic EQ, Android Auto, Google Cast, and WebDAV/SMB support.',
     repoSlug: 'NayanChavare/PrismTube-Music',
     repoUrl: 'https://github.com/NayanChavare/PrismTube-Music',
     logoSrc: './images/ptmusic-logo.png',
@@ -98,9 +98,9 @@ export const APPS: Record<AppId, AppDefinition> = {
     badgeText: 'YouTube Music Client',
     highlights: [
       'Word-synced, romanized & translated lyrics from 10+ providers',
-      'Bit-perfect USB DAC exclusive mode & gapless 0–12s crossfade',
+      'Bit-perfect USB DAC exclusive mode & 0–12s crossfade',
       'Dynamic Tone Pad + 7-band EQ, Dolby Atmos & Spatial Audio',
-      'Offline downloads, Android Auto, Google Cast & Replay stats',
+      'Offline downloads, WebDAV / SMB shares, Android Auto & Cast',
     ],
     fallbackRelease: {
       tagName: 'v3.6.1',
@@ -196,9 +196,9 @@ export const SCREENSHOTS: ScreenshotItem[] = [
   {
     id: 'ptm-radio',
     app: 'music',
-    title: 'Personalized Radio & Mixes',
+    title: 'Radio & Personalized Mixes',
     caption:
-      'Supermix, Discover Mix, Replay Mix, and mood-curated stations ready with one tap.',
+      'Supermix, Discover Mix, My Mixes, and mood-curated stations ready with one tap.',
     src: './images/ptm-radio.webp',
     tag: 'Radio & Mixes',
     glow: 'rgba(56, 189, 248, 0.25)',
@@ -207,15 +207,15 @@ export const SCREENSHOTS: ScreenshotItem[] = [
 
 export const INTEGRATIONS = [
   { name: 'YouTube & Music', detail: 'InnerTube + TV_SABR' },
-  { name: 'Morphe Patches', detail: 'Ad-Free Stream Engine' },
+  { name: 'Morphe Spoofing', detail: 'Ad-Free Stream Engine' },
   { name: 'USB DAC Direct', detail: 'Bit-Perfect Hardware' },
   { name: '7-Band & Tone EQ', detail: 'Dynamic + Manual Curves' },
   { name: 'Dolby Atmos', detail: 'Spatial Audio Support' },
   { name: 'Google Cast', detail: 'TV & Speaker Output' },
   { name: 'Android Auto', detail: 'Dashboard & Steering' },
-  { name: 'Picture-in-Picture', detail: 'Auto-PiP on Exit' },
+  { name: 'Home Widgets', detail: '2×2, 4×2 & Pill' },
   { name: 'Google Drive', detail: 'Cloud App Backup' },
-  { name: 'WebDAV Sync', detail: 'Self-Hosted Library' },
+  { name: 'WebDAV & SMB', detail: 'Self-Hosted & LAN' },
 ];
 
 export interface BentoFeature {
@@ -244,10 +244,10 @@ export const BENTO_FEATURES: BentoFeature[] = [
     metrics: ['TV_SABR Default', 'Zero Ads'],
   },
   {
-    badge: '10+ Lyrics Sources',
+    badge: 'Multi-Source Lyrics',
     title: 'Every Word Lit On Time',
     subtitle:
-      'Synchronized line and word-level lyrics pulled from LRCLIB, BetterLyrics, SimpMusic, BiniLyrics, LyricsPlus, Genius, and more with romanization.',
+      'Synchronized line and word-level lyrics pulled from multiple providers with inline translation, romanization, and animated cover art.',
     app: 'music',
     metrics: ['Word-Level Sync', 'Auto Translate'],
   },
@@ -261,19 +261,19 @@ export const BENTO_FEATURES: BentoFeature[] = [
   },
   {
     badge: 'Audiophile Output',
-    title: 'Bit-Perfect USB DAC & Automix',
+    title: 'Bit-Perfect USB DAC & EQ',
     subtitle:
-      'Bypass Android resampling with USB Direct, DAP Exclusive, or USB Android 14+ output, 32-bit float PCM, 0–12s gapless crossfade, and Automix.',
+      'Bypass Android resampling with USB Direct, DAP Exclusive, or USB Android 14+ output, 32-bit float PCM, 0–12s crossfade, and 7-band + Tone Pad EQ.',
     app: 'music',
     metrics: ['32-bit Float', 'USB Direct'],
   },
   {
-    badge: 'Accounts & Offline',
-    title: 'Your Library, Anywhere',
+    badge: 'Offline & Cloud',
+    title: 'Local, LAN & Drive Ready',
     subtitle:
-      'Multi-account Google & Brand channel switching, offline downloads with embedded tags in Music/PT Music, Google Drive & WebDAV backup, and Replay cards.',
+      'Multi-account Google & Brand channel switching, offline downloads, local folder playback, WebDAV & SMB shares, and Google Drive backup.',
     app: 'both',
-    metrics: ['Drive & WebDAV', 'Offline FLAC/Opus'],
+    metrics: ['Drive Backup', 'WebDAV & SMB'],
   },
 ];
 
