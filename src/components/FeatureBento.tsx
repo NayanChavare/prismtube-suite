@@ -16,11 +16,11 @@ export function FeatureBento() {
         {BENTO_FEATURES.map((feat) => (
           <div
             key={feat.title}
-            className="liquid-glass flex flex-col justify-between rounded-3xl p-6 transition-transform duration-300 hover:-translate-y-0.5"
+            className="liquid-glass group flex flex-col justify-between rounded-3xl p-6 transition-all duration-300 hover:-translate-y-0.5"
           >
             <div>
               <div className="flex items-center justify-between gap-2">
-                <span className="liquid-glass-pill rounded-full px-3 py-1 text-[11px] font-semibold text-white/85">
+                <span className="liquid-glass-pill rounded-full px-3 py-1 text-[11px] font-semibold text-white/90">
                   {feat.badge}
                 </span>
                 <span className="text-[11px] font-medium text-white/45">
@@ -33,6 +33,17 @@ export function FeatureBento() {
               </div>
               <h3 className="mt-5 text-lg font-bold tracking-tight text-white">{feat.title}</h3>
               <p className="mt-2 text-[14px] leading-relaxed text-white/60">{feat.subtitle}</p>
+            </div>
+
+            <div className="mt-5 flex flex-wrap gap-1.5 border-t border-white/10 pt-4">
+              {feat.metrics.map((m) => (
+                <span
+                  key={m}
+                  className="rounded-full bg-white/[0.05] px-2.5 py-0.5 text-[11px] font-medium text-white/75 ring-1 ring-white/10"
+                >
+                  {m}
+                </span>
+              ))}
             </div>
           </div>
         ))}

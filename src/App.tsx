@@ -1,6 +1,7 @@
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { AppSuiteCards } from './components/AppSuiteCards';
+import { InteractiveShowcase } from './components/InteractiveShowcase';
 import { IntegrationsStrip } from './components/IntegrationsStrip';
 import { ScreenshotGallery } from './components/ScreenshotGallery';
 import { FeatureBento } from './components/FeatureBento';
@@ -12,11 +13,12 @@ export function App() {
   const { releases } = useGitHubReleases();
 
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="bg-oled-grid min-h-screen bg-black text-white">
       <Navbar />
       <main>
         <Hero releases={releases} />
         <AppSuiteCards releases={releases} />
+        <InteractiveShowcase />
         <IntegrationsStrip />
         <ScreenshotGallery />
         <FeatureBento />

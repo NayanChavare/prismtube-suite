@@ -62,24 +62,32 @@ export function ScreenshotGallery() {
             key={shot.id}
             type="button"
             onClick={() => setSelected(shot)}
-            className="liquid-glass group flex flex-col overflow-hidden rounded-3xl p-4 text-left transition-transform duration-300 hover:-translate-y-1"
+            className="liquid-glass group relative flex flex-col overflow-hidden rounded-3xl p-4 text-left transition-all duration-300 hover:-translate-y-1.5"
           >
-            <div className="relative overflow-hidden rounded-2xl bg-black/90 ring-1 ring-white/10">
-              <img
-                src={shot.src}
-                alt={shot.title}
-                loading="lazy"
-                className="aspect-[10/16] w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
-              />
-              <span className="liquid-glass-pill absolute right-3 top-3 inline-flex size-8 items-center justify-center rounded-full text-white/80 opacity-0 transition-opacity group-hover:opacity-100">
-                <Expand className="size-3.5" />
-              </span>
-              <span className="liquid-glass-pill absolute bottom-3 left-3 rounded-full px-2.5 py-1 text-[11px] font-semibold text-white/90">
-                {shot.tag}
-              </span>
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute -top-12 left-1/2 h-40 w-40 -translate-x-1/2 rounded-full opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-100"
+              style={{ background: shot.glow }}
+            />
+
+            <div className="device-frame relative w-full overflow-hidden rounded-[26px] p-1.5">
+              <div className="relative overflow-hidden rounded-[20px] bg-black">
+                <img
+                  src={shot.src}
+                  alt={shot.title}
+                  loading="lazy"
+                  className="aspect-[10/16] w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+                />
+                <span className="liquid-glass-pill absolute right-3 top-3 inline-flex size-8 items-center justify-center rounded-full text-white/85 opacity-0 transition-opacity group-hover:opacity-100">
+                  <Expand className="size-3.5" />
+                </span>
+                <span className="liquid-glass-pill absolute bottom-3 left-3 rounded-full px-2.5 py-1 text-[11px] font-semibold text-white/95">
+                  {shot.tag}
+                </span>
+              </div>
             </div>
 
-            <div className="mt-4 px-1">
+            <div className="relative mt-4 px-1">
               <h3 className="text-base font-semibold tracking-tight text-white">{shot.title}</h3>
               <p className="mt-1 text-[13px] leading-relaxed text-white/60">{shot.caption}</p>
             </div>
@@ -93,7 +101,7 @@ export function ScreenshotGallery() {
           aria-modal="true"
           aria-label={selected.title}
           onClick={() => setSelected(null)}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-xl"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/88 p-4 backdrop-blur-2xl"
         >
           <div
             onClick={(e) => e.stopPropagation()}
@@ -107,7 +115,7 @@ export function ScreenshotGallery() {
             >
               <X className="size-4" />
             </button>
-            <div className="overflow-hidden rounded-2xl bg-black ring-1 ring-white/10">
+            <div className="overflow-hidden rounded-2xl bg-black ring-1 ring-white/15">
               <img
                 src={selected.src}
                 alt={selected.title}
