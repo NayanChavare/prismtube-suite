@@ -5,6 +5,7 @@ import { InteractiveShowcase } from './components/InteractiveShowcase';
 import { IntegrationsStrip } from './components/IntegrationsStrip';
 import { ScreenshotGallery } from './components/ScreenshotGallery';
 import { FeatureBento } from './components/FeatureBento';
+import { LatestUpdates } from './components/LatestUpdates';
 import { DownloadSection } from './components/DownloadSection';
 import { Footer } from './components/Footer';
 import { useGitHubReleases } from './hooks/useGitHubReleases';
@@ -22,6 +23,7 @@ export function App() {
         <IntegrationsStrip />
         <ScreenshotGallery />
         <FeatureBento />
+        <LatestUpdates />
         <DownloadSection releases={releases} />
       </main>
       <Footer />

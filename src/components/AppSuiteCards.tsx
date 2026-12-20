@@ -52,7 +52,7 @@ export function AppSuiteCards({ releases }: AppSuiteCardsProps) {
                         <h3 className="text-xl font-bold tracking-tight text-white sm:text-2xl">
                           {app.name}
                         </h3>
-                        <span className="rounded-full bg-white/10 px-2.5 py-0.5 text-[11px] font-semibold text-white/80 ring-1 ring-white/10">
+                        <span className="shrink-0 whitespace-nowrap rounded-full bg-white/10 px-2.5 py-0.5 text-[11px] font-semibold text-white/80 ring-1 ring-white/10">
                           {rel.tagName}
                         </span>
                       </div>

@@ -51,6 +51,12 @@ export function Navbar() {
           >
             Features
           </a>
+          <a
+            href="#updates"
+            className="hidden rounded-full px-3 py-1.5 transition-colors hover:bg-white/10 hover:text-white md:inline-flex"
+          >
+            Updates
+          </a>
         </div>
 
         <div className="flex shrink-0 items-center gap-2">

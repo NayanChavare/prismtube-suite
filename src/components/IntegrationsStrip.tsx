@@ -1,9 +1,11 @@
 import {
-  PlayCircle,
+  Sparkles,
+  Palette,
   ShieldCheck,
   Usb,
   Sliders,
   AudioLines,
+  PictureInPicture2,
   Cast,
   Car,
   LayoutGrid,
@@ -13,11 +15,13 @@ import {
 import { INTEGRATIONS } from '../data/apps';
 
 const ICONS = [
-  PlayCircle,
+  Sparkles,
+  Palette,
   ShieldCheck,
   Usb,
   Sliders,
   AudioLines,
+  PictureInPicture2,
   Cast,
   Car,
   LayoutGrid,
@@ -33,12 +37,13 @@ export function IntegrationsStrip() {
           Built around everything Android does best.
         </h2>
         <p className="mx-auto mt-3 max-w-2xl text-sm text-white/60 sm:text-base">
-          Morphe stream spoofing, exclusive USB DAC output, 7-band EQ, Dolby Atmos, Google Cast,
-          Android Auto, home widgets, Google Drive backup, and WebDAV + SMB shares.
+          Both Liquid Glass &amp; Material 3 Expressive, Morphe v2.6 spoofing, USB DAC output,
+          7-band EQ, Dolby Atmos, PiP, Google Cast, Android Auto, widgets, Drive backup, and
+          WebDAV + SMB shares.
         </p>
       </div>
 
-      <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5">
+      <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
         {INTEGRATIONS.map((item, idx) => {
           const Icon = ICONS[idx % ICONS.length];
           return (

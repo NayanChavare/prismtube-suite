@@ -60,10 +60,11 @@ export function Hero({ releases }: HeroProps) {
           </h1>
 
           <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-white/65 sm:text-lg lg:mx-0">
-            Two open-source YouTube &amp; YouTube Music clients crafted in translucent{' '}
-            <span className="font-medium text-white/95">Liquid Glass</span>. Powered by Morphe{' '}
-            <span className="font-mono text-[14px] text-white/85">TV_SABR</span> stream spoofing,
-            word-synced lyrics, Picture-in-Picture, and bit-perfect USB DAC audio.
+            Two open-source YouTube &amp; YouTube Music clients crafted in{' '}
+            <span className="font-medium text-white/95">Material 3 Expressive</span> &amp;
+            artwork-matched <span className="font-medium text-white/95">Liquid Glass</span>. With
+            Morphe <span className="font-mono text-[14px] text-white/85">TV_SABR</span> spoofing,
+            fluid player morphs, backing-vocal lyrics, swipe-up fullscreen, and USB DAC audio.
           </p>
 
           {/* Interactive App Switcher Pill */}
@@ -201,10 +202,10 @@ export function Hero({ releases }: HeroProps) {
             </div>
             <div>
               <div className="text-[11px] font-semibold text-white">
-                {activeApp === 'music' ? 'USB Direct · 32-bit Float' : 'Morphe TV_SABR · Ad-Free'}
+                Liquid Glass · M3 Expressive
               </div>
               <div className="text-[10px] text-white/55">
-                {activeApp === 'music' ? 'Crossfade + Synced Lyrics' : 'Auto-PiP & Background Play'}
+                {activeApp === 'music' ? 'USB Direct · [bg:] Lyrics' : 'TV_SABR · Swipe-Up Fullscreen'}
               </div>
             </div>
           </div>

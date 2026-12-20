@@ -41,7 +41,7 @@ export const APPS: Record<AppId, AppDefinition> = {
     packageName: 'com.prismtube.app',
     tagline: 'Aesthetic YouTube Video Client',
     description:
-      'Ad-free YouTube video, Shorts, and live HLS streaming wrapped in a translucent Liquid Glass UI with Picture-in-Picture, multi-account Google sign-in, and background playback.',
+      'Ad-free YouTube video, Shorts, and live HLS streaming with Material 3 Expressive dynamic color, QPR2 artwork-matched Liquid Glass, fluid player morphs, and swipe-up fullscreen.',
     repoSlug: 'NayanChavare/PrismTube',
     repoUrl: 'https://github.com/NayanChavare/PrismTube',
     logoSrc: './images/prismtube-logo.png',
@@ -49,35 +49,35 @@ export const APPS: Record<AppId, AppDefinition> = {
     glowColor: 'rgba(212, 212, 216, 0.16)',
     badgeText: 'YouTube Video Client',
     highlights: [
-      'Morphe TV_SABR stream spoofing & ad-free playback',
-      'Interactive Watch & Shorts player (2x hold, ±10s tap, 0.5x–3x)',
-      'Auto Picture-in-Picture & Media3 background playback',
-      'Multi-account Google login, Brand channels & Drive backup',
+      'Material 3 Expressive, QPR2 glass & channel-matched tinting (Android 12+)',
+      'Fluid mini-player morph, swipe-up fullscreen & 45s warm video resume',
+      'Morphe v2.6 TV_SABR spoofing, Shorts, PiP & capped SABR memory',
+      'News-free Home feed, progressive channel open & H:MM:SS durations',
     ],
     fallbackRelease: {
-      tagName: 'v3.6.1',
-      releaseUrl: 'https://github.com/NayanChavare/PrismTube/releases/tag/v3.6.1',
-      publishedAt: '2026-12-14T19:25:58Z',
+      tagName: 'v3.6.2.1',
+      releaseUrl: 'https://github.com/NayanChavare/PrismTube/releases/tag/v3.6.2.1',
+      publishedAt: '2026-12-18T16:41:10Z',
       stars: 2,
       assets: [
         {
-          name: 'PrismTube-v3.6.1_arm64-v8a.apk',
+          name: 'PrismTube-v3.6.2.1_arm64-v8a.apk',
           arch: 'arm64-v8a',
           recommended: true,
-          sizeBytes: 18976587,
-          url: 'https://github.com/NayanChavare/PrismTube/releases/download/v3.6.1/PrismTube-v3.6.1_arm64-v8a.apk',
+          sizeBytes: 18976595,
+          url: 'https://github.com/NayanChavare/PrismTube/releases/download/v3.6.2.1/PrismTube-v3.6.2.1_arm64-v8a.apk',
         },
         {
-          name: 'PrismTube-v3.6.1.apk',
+          name: 'PrismTube-v3.6.2.1.apk',
           arch: 'Universal',
-          sizeBytes: 25713469,
-          url: 'https://github.com/NayanChavare/PrismTube/releases/download/v3.6.1/PrismTube-v3.6.1.apk',
+          sizeBytes: 25713477,
+          url: 'https://github.com/NayanChavare/PrismTube/releases/download/v3.6.2.1/PrismTube-v3.6.2.1.apk',
         },
         {
-          name: 'PrismTube-v3.6.1_armeabi-v7a.apk',
+          name: 'PrismTube-v3.6.2.1_armeabi-v7a.apk',
           arch: 'armeabi-v7a',
-          sizeBytes: 18529517,
-          url: 'https://github.com/NayanChavare/PrismTube/releases/download/v3.6.1/PrismTube-v3.6.1_armeabi-v7a.apk',
+          sizeBytes: 18529525,
+          url: 'https://github.com/NayanChavare/PrismTube/releases/download/v3.6.2.1/PrismTube-v3.6.2.1_armeabi-v7a.apk',
         },
       ],
     },
@@ -89,7 +89,7 @@ export const APPS: Record<AppId, AppDefinition> = {
     packageName: 'com.prismtube.music',
     tagline: 'Apple-Music-Inspired Streaming',
     description:
-      'A clean, frosted-glass YouTube Music client featuring word-synced lyrics, gapless crossfade, bit-perfect USB DAC output, dynamic EQ, Android Auto, Google Cast, and WebDAV/SMB support.',
+      'A frosted-glass YouTube Music client with Material 3 Expressive theming, artwork-matched QPR2 blur, [bg:] backing-vocal lyrics, bit-perfect USB DAC audio, and WebDAV/SMB support.',
     repoSlug: 'NayanChavare/PrismTube-Music',
     repoUrl: 'https://github.com/NayanChavare/PrismTube-Music',
     logoSrc: './images/ptmusic-logo.png',
@@ -97,35 +97,35 @@ export const APPS: Record<AppId, AppDefinition> = {
     glowColor: 'rgba(216, 199, 176, 0.2)',
     badgeText: 'YouTube Music Client',
     highlights: [
-      'Word-synced, romanized & translated lyrics from 10+ providers',
-      'Bit-perfect USB DAC exclusive mode & 0–12s crossfade',
-      'Dynamic Tone Pad + 7-band EQ, Dolby Atmos & Spatial Audio',
-      'Offline downloads, WebDAV / SMB shares, Android Auto & Cast',
+      'Material 3 Expressive & seamless artwork-matched glass tinting (API 31+)',
+      'Word-synced lyrics with [bg:] backing vocals & stricter multi-source matching',
+      'Bit-perfect USB DAC, call-safe resume, 0–12s crossfade & 7-band EQ',
+      'Reordered Library, expanded WAV/SAF local scan, WebDAV/SMB & Cast',
     ],
     fallbackRelease: {
-      tagName: 'v3.6.1',
-      releaseUrl: 'https://github.com/NayanChavare/PrismTube-Music/releases/tag/v3.6.1',
-      publishedAt: '2026-12-14T19:48:46Z',
+      tagName: 'v3.6.2.1',
+      releaseUrl: 'https://github.com/NayanChavare/PrismTube-Music/releases/tag/v3.6.2.1',
+      publishedAt: '2026-12-18T08:16:40Z',
       stars: 1,
       assets: [
         {
-          name: 'PTMusic-v3.6.1_arm64-v8a.apk',
+          name: 'PTMusic-v3.6.2.1_arm64-v8a.apk',
           arch: 'arm64-v8a',
           recommended: true,
-          sizeBytes: 22818641,
-          url: 'https://github.com/NayanChavare/PrismTube-Music/releases/download/v3.6.1/PTMusic-v3.6.1_arm64-v8a.apk',
+          sizeBytes: 22834969,
+          url: 'https://github.com/NayanChavare/PrismTube-Music/releases/download/v3.6.2.1/PTMusic-v3.6.2.1_arm64-v8a.apk',
         },
         {
-          name: 'PTMusic-v3.6.1.apk',
+          name: 'PTMusic-v3.6.2.1.apk',
           arch: 'Universal',
-          sizeBytes: 27743809,
-          url: 'https://github.com/NayanChavare/PrismTube-Music/releases/download/v3.6.1/PTMusic-v3.6.1.apk',
+          sizeBytes: 27760137,
+          url: 'https://github.com/NayanChavare/PrismTube-Music/releases/download/v3.6.2.1/PTMusic-v3.6.2.1.apk',
         },
         {
-          name: 'PTMusic-v3.6.1_armeabi-v7a.apk',
+          name: 'PTMusic-v3.6.2.1_armeabi-v7a.apk',
           arch: 'armeabi-v7a',
-          sizeBytes: 21872295,
-          url: 'https://github.com/NayanChavare/PrismTube-Music/releases/download/v3.6.1/PTMusic-v3.6.1_armeabi-v7a.apk',
+          sizeBytes: 21888623,
+          url: 'https://github.com/NayanChavare/PrismTube-Music/releases/download/v3.6.2.1/PTMusic-v3.6.2.1_armeabi-v7a.apk',
         },
       ],
     },
@@ -158,7 +158,7 @@ export const SCREENSHOTS: ScreenshotItem[] = [
     app: 'music',
     title: 'Word-Synced & Translated Lyrics',
     caption:
-      'Blurred artwork backdrop with Apple-inspired line focus, multi-provider sync, and instant translation.',
+      'Blurred artwork backdrop with Apple-inspired line focus, [bg:] backing vocals, and instant translation.',
     src: './images/ptm-lyrics.webp',
     tag: 'Synced Lyrics',
     glow: 'rgba(198, 176, 146, 0.18)',
@@ -168,7 +168,7 @@ export const SCREENSHOTS: ScreenshotItem[] = [
     app: 'prismtube',
     title: 'Distraction-Free Watch Player',
     caption:
-      'Frosted overlay controls, 0.5x–3x playback speed, multi-language audio tracks, looping, and instant fullscreen.',
+      'Frosted overlay controls, swipe-up fullscreen, 0.5x–3x playback speed, multi-language audio, and looping.',
     src: './images/pt-watch.webp',
     tag: 'Video Player',
     glow: 'rgba(212, 212, 216, 0.16)',
@@ -178,7 +178,7 @@ export const SCREENSHOTS: ScreenshotItem[] = [
     app: 'music',
     title: 'Refracting Liquid Glass Bars',
     caption:
-      'Real-time backdrop blur & lens refraction across the floating miniplayer and 5-tab navigation dock.',
+      'Real-time QPR2 tinted blur & lens refraction across the floating miniplayer and 5-tab navigation dock.',
     src: './images/ptm-home.webp',
     tag: 'PT Music Home',
     glow: 'rgba(163, 184, 172, 0.18)',
@@ -206,11 +206,13 @@ export const SCREENSHOTS: ScreenshotItem[] = [
 ];
 
 export const INTEGRATIONS = [
-  { name: 'YouTube & Music', detail: 'InnerTube + TV_SABR' },
-  { name: 'Morphe Spoofing', detail: 'Ad-Free Stream Engine' },
+  { name: 'Liquid Glass UI', detail: 'QPR2 Blur & Refraction' },
+  { name: 'Material 3 Expressive', detail: 'Dynamic · Android 12+' },
+  { name: 'Morphe v2.6 Spoofing', detail: 'TV_SABR & Ad-Free' },
   { name: 'USB DAC Direct', detail: 'Bit-Perfect Hardware' },
   { name: '7-Band & Tone EQ', detail: 'Dynamic + Manual Curves' },
-  { name: 'Dolby Atmos', detail: 'Spatial Audio Support' },
+  { name: 'Dolby Atmos', detail: 'Fixed Stereo Spatial' },
+  { name: 'Picture-in-Picture', detail: 'Auto-PiP & Warm Resume' },
   { name: 'Google Cast', detail: 'TV & Speaker Output' },
   { name: 'Android Auto', detail: 'Dashboard & Steering' },
   { name: 'Home Widgets', detail: '2×2, 4×2 & Pill' },
@@ -228,52 +230,125 @@ export interface BentoFeature {
 
 export const BENTO_FEATURES: BentoFeature[] = [
   {
-    badge: 'Liquid Glass UI',
-    title: 'True Backdrop Refraction',
+    badge: 'Dual Design System',
+    title: 'Liquid Glass + M3 Expressive',
     subtitle:
-      'Built on Kyant0/backdrop RenderEffects and Haze translucent surfaces. Floating bars sample and refract whatever artwork or video scrolls beneath them.',
+      'Ships with both frosted QPR2 Liquid Glass (unified 24/22/26dp blur, anchored menus & artwork-matched bar tinting) and Material 3 Expressive (wallpaper-tinted surfaces, 22dp cards & expressive switches on Android 12+).',
     app: 'both',
-    metrics: ['RenderEffect Blur', 'Dynamic Palettes'],
+    metrics: ['Liquid Glass', 'M3 Expressive'],
   },
   {
-    badge: 'Morphe Engine',
-    title: 'Ad-Free SABR & HLS',
+    badge: 'Fluid Player Motion',
+    title: 'Morphs & Instant Resume',
     subtitle:
-      'Powered by Morphe stream spoofing (TV_SABR), incremental UMP streaming, live HLS playback, and BotGuard PoToken minting without heavy extractors.',
+      'Direct container morphing from the mini-player pill into the full player. PrismTube adds swipe-up fullscreen, single-TextureView transitions, and 45s warm video track retention.',
     app: 'both',
-    metrics: ['TV_SABR Default', 'Zero Ads'],
+    metrics: ['Mini → Player Morph', 'Swipe-Up Fullscreen'],
   },
   {
-    badge: 'Multi-Source Lyrics',
-    title: 'Every Word Lit On Time',
+    badge: 'Upgraded Lyrics',
+    title: 'Backing Vocals & Tighter Sync',
     subtitle:
-      'Synchronized line and word-level lyrics pulled from multiple providers with inline translation, romanization, and animated cover art.',
+      'Normalized title, version, artist, and duration checks across KuGou, LRCLIB, Unison, and Genius, plus LRC [bg:] backing vocal rows, closing syllable cleanup, and translation.',
     app: 'music',
-    metrics: ['Word-Level Sync', 'Auto Translate'],
+    metrics: ['[bg:] Backing Vocals', 'Stricter Matching'],
   },
   {
-    badge: 'PiP & Gestures',
-    title: 'Video Built for One Hand',
+    badge: 'Morphe & Stability',
+    title: 'Lean SABR, Longer Sessions',
     subtitle:
-      'Auto-enter Picture-in-Picture on exit, double-tap ±10s seek, press-and-hold 2x speed, Shorts comments, captions, and multi-audio track switching.',
+      'Updated Morphe v2.6 clients with capped SABR chunk RAM (6 MB/handle, 24 MB global), onTrimMemory cleanup, flicker-free Shorts transitions, and a news-free Home feed.',
     app: 'prismtube',
-    metrics: ['0.5x–3x Speed', 'Auto-PiP'],
+    metrics: ['24 MB SABR Cap', 'No News Clutter'],
   },
   {
-    badge: 'Audiophile Output',
-    title: 'Bit-Perfect USB DAC & EQ',
+    badge: 'Audiophile & Calls',
+    title: 'Bit-Perfect DAC & Call Resume',
     subtitle:
-      'Bypass Android resampling with USB Direct, DAP Exclusive, or USB Android 14+ output, 32-bit float PCM, 0–12s crossfade, and 7-band + Tone Pad EQ.',
+      'USB Direct, DAP Exclusive, and USB Android 14+ output, 32-bit float PCM, fixed Dolby Atmos/Spatial coexistence, 0–12s crossfade, and CallPlaybackTracker for clean post-call resume.',
     app: 'music',
-    metrics: ['32-bit Float', 'USB Direct'],
+    metrics: ['Call-Safe Playback', 'USB Direct'],
   },
   {
-    badge: 'Offline & Cloud',
-    title: 'Local, LAN & Drive Ready',
+    badge: 'Library & Cold Start',
+    title: 'Faster Caching & Local Scan',
     subtitle:
-      'Multi-account Google & Brand channel switching, offline downloads, local folder playback, WebDAV & SMB shares, and Google Drive backup.',
+      'Disk-backed account avatar caching on cold start, persistent Library caching, reordered Library layout, broader WAV/SAF local scanning, WebDAV/SMB shares, and Drive backup.',
     app: 'both',
-    metrics: ['Drive Backup', 'WebDAV & SMB'],
+    metrics: ['Avatar Disk Cache', 'WAV & SAF Scan'],
+  },
+];
+
+export interface UpdateItem {
+  app: AppId;
+  badge: string;
+  title: string;
+  summary: string;
+  commit: string;
+  commitUrl: string;
+  date: string;
+}
+
+export const LATEST_UPDATES: UpdateItem[] = [
+  {
+    app: 'prismtube',
+    badge: 'QPR2 Glass',
+    title: 'Channel-Matched Tinting & Cleaner Home Grid',
+    summary:
+      'Aligned QPR2 glass tint, opacity, and anchored popover motion with PT Music, propagated YouTube channel artwork colors into bars/menus, coalesced Home video grids, and themed dialogs.',
+    commit: 'a51d3d1',
+    commitUrl: 'https://github.com/NayanChavare/PrismTube/commit/a51d3d1',
+    date: 'Dec 20, 2026',
+  },
+  {
+    app: 'prismtube',
+    badge: 'M3E & Morphs',
+    title: 'Material 3 Expressive, Avatar Cache & Swipe-Up Fullscreen',
+    summary:
+      'Enabled dynamic Material 3 Expressive on Android 12+, added disk-cached profile avatars, fluid mini-player-to-Watch morphing, swipe-up fullscreen, and 45s warm video resume.',
+    commit: '4c3942a',
+    commitUrl: 'https://github.com/NayanChavare/PrismTube/commit/4c3942a',
+    date: 'Dec 20, 2026',
+  },
+  {
+    app: 'prismtube',
+    badge: 'Feed & Memory',
+    title: 'News-Free Home, H:MM:SS & Capped SABR Buffers',
+    summary:
+      'Filtered Top/Breaking News shelves out of Home, switched 1hr+ videos to H:MM:SS, capped SABR RAM buffers (24 MB global), eliminated Shorts transition flicker, and upgraded Up Next to hq720.',
+    commit: '40604fd',
+    commitUrl: 'https://github.com/NayanChavare/PrismTube/commit/40604fd',
+    date: 'Dec 16–18, 2026',
+  },
+  {
+    app: 'music',
+    badge: 'v4.0.0 on main',
+    title: 'Artwork-Matched Glass, Unified Blur & Liked Music Cleanup',
+    summary:
+      'Added seamless album/artist/song glass tinting across bars and menus, unified QPR2 blur radii (24/22/26dp), trigger-anchored menu motion, and stopped Suggested songs on Liked Music.',
+    commit: 'a756626',
+    commitUrl: 'https://github.com/NayanChavare/PrismTube-Music/commit/a756626',
+    date: 'Dec 20, 2026',
+  },
+  {
+    app: 'music',
+    badge: 'Lyrics & M3E',
+    title: '[bg:] Backing Vocals, M3 Expressive & Spatial Atmos Fix',
+    summary:
+      'Enabled Material 3 Expressive on Android 12+, parsed LRC [bg:] backing vocals with closing syllable cleanup, guarded shared OkHttp dispatcher lifetime, and fixed stereo Spatial Audio with stale Atmos tags.',
+    commit: 'c501b9a',
+    commitUrl: 'https://github.com/NayanChavare/PrismTube-Music/commit/c501b9a',
+    date: 'Dec 20, 2026',
+  },
+  {
+    app: 'music',
+    badge: 'Playback & Library',
+    title: 'Call-Safe Resume, Expanded Local Scan & Tighter Lyrics',
+    summary:
+      'Added CallPlaybackTracker for reliable post-call resume, broadened local scans (removed IS_MUSIC filter, added WAV/SAF), reordered Library, removed subscriber counts, and tightened multi-provider lyrics matching.',
+    commit: 'e870825',
+    commitUrl: 'https://github.com/NayanChavare/PrismTube-Music/commit/e870825',
+    date: 'Dec 16–18, 2026',
   },
 ];
 

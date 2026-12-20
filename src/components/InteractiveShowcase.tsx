@@ -2,10 +2,10 @@ import { useState } from 'react';
 import { Sliders, Sparkles, Usb, Waves } from 'lucide-react';
 
 const LYRIC_LINES = [
-  "I didn't think you'd understand me",
-  'How could you ever even try?',
-  "I don't wanna tiptoe, but I don't wanna hide",
-  "Just wanna let this story die, and I'll be alright",
+  { text: "I didn't think you'd understand me", bg: null },
+  { text: 'How could you ever even try?', bg: '(ever even try)' },
+  { text: "I don't wanna tiptoe, but I don't wanna hide", bg: null },
+  { text: "Just wanna let this story die, and I'll be alright", bg: '(be alright)' },
 ];
 
 const OUTPUT_MODES = [
@@ -60,16 +60,27 @@ export function InteractiveShowcase() {
               const isActive = idx === activeLine;
               return (
                 <button
-                  key={line}
+                  key={line.text}
                   type="button"
                   onClick={() => setActiveLine(idx)}
-                  className={`block w-full text-left text-lg font-bold tracking-tight transition-all duration-300 sm:text-xl ${
+                  className={`block w-full text-left transition-all duration-300 ${
                     isActive
                       ? 'scale-[1.01] text-white drop-shadow-[0_0_16px_rgba(255,255,255,0.35)]'
                       : 'text-white/30 hover:text-white/60'
                   }`}
                 >
-                  {line}
+                  <span className="block text-lg font-bold tracking-tight sm:text-xl">
+                    {line.text}
+                  </span>
+                  {line.bg && (
+                    <span
+                      className={`mt-0.5 block text-xs font-medium italic ${
+                        isActive ? 'text-[#d8c7b0]/90' : 'text-white/25'
+                      }`}
+                    >
+                      {line.bg}
+                    </span>
+                  )}
                 </button>
               );
             })}
