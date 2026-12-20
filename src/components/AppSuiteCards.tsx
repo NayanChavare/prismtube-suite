@@ -32,7 +32,7 @@ export function AppSuiteCards({ releases }: AppSuiteCardsProps) {
               key={id}
               className="liquid-glass group relative flex min-w-0 flex-col justify-between overflow-hidden rounded-3xl p-6 sm:p-8"
             >
-              {/* Subtle top-right glow matching app icon */}
+              {/* Subtle top-right metallic ambient glow */}
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute -right-16 -top-16 size-64 rounded-full blur-3xl transition-opacity duration-500 group-hover:opacity-100 opacity-75"
@@ -69,7 +69,7 @@ export function AppSuiteCards({ releases }: AppSuiteCardsProps) {
                 <ul className="mt-6 space-y-2.5">
                   {app.highlights.map((item) => (
                     <li key={item} className="flex items-start gap-2.5 text-sm text-white/80">
-                      <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-white/10 text-white">
+                      <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-[#d8c7b0]/12 text-[#e6d8c4] ring-1 ring-[#d8c7b0]/20">
                         <Check className="size-3" />
                       </span>
                       <span>{item}</span>

@@ -29,15 +29,15 @@ export function Hero({ releases }: HeroProps) {
 
   return (
     <section className="relative overflow-x-clip pt-24 pb-14 sm:pt-36 sm:pb-24">
-      {/* Dynamic ambient backdrop glow matching active app */}
+      {/* Dynamic ambient backdrop glow — warm champagne & brushed titanium */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-28 left-1/2 h-[540px] w-[720px] -translate-x-1/2 rounded-full blur-[130px] transition-all duration-700 sm:h-[680px] sm:w-[1080px] sm:blur-[140px]"
         style={{
           background:
             activeApp === 'music'
-              ? 'radial-gradient(circle at 42% 40%, rgba(168,85,247,0.34), rgba(250,45,72,0.22) 45%, rgba(56,189,248,0.16) 75%, transparent 100%)'
-              : 'radial-gradient(circle at 42% 40%, rgba(250,45,72,0.36), rgba(236,72,153,0.18) 50%, rgba(249,115,22,0.12) 80%, transparent 100%)',
+              ? 'radial-gradient(circle at 42% 38%, rgba(216,199,176,0.22), rgba(161,161,170,0.10) 48%, rgba(52,211,153,0.06) 76%, transparent 100%)'
+              : 'radial-gradient(circle at 42% 38%, rgba(228,228,231,0.18), rgba(148,163,184,0.10) 50%, rgba(216,199,176,0.06) 80%, transparent 100%)',
         }}
       />
 
@@ -45,7 +45,7 @@ export function Hero({ releases }: HeroProps) {
         {/* Left copy */}
         <div className="min-w-0 text-center lg:text-left">
           <div className="liquid-glass-pill mb-5 inline-flex max-w-full items-center gap-2 rounded-full px-3 py-1.5 text-[11px] font-medium text-white/85 sm:mb-6 sm:px-3.5 sm:text-[12px]">
-            <span className="inline-block size-2 shrink-0 rounded-full bg-rose-500 shadow-[0_0_12px_#FA2D48]" />
+            <span className="inline-block size-2 shrink-0 rounded-full bg-emerald-400 shadow-[0_0_10px_rgba(52,211,153,0.75)]" />
             <span className="truncate">Open-Source Android Suite · GPLv3 · Ad-Free</span>
           </div>
 
@@ -103,7 +103,7 @@ export function Hero({ releases }: HeroProps) {
                 }
                 className="liquid-glass-pill inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-[12px] font-medium text-white/85 transition"
               >
-                <Sparkles className="size-3 text-fuchsia-400" />
+                <Sparkles className="size-3 text-[#d8c7b0]" />
                 {musicView === 'lyrics' ? 'Show Now Playing' : 'Show Synced Lyrics'}
               </button>
             )}
@@ -194,10 +194,10 @@ export function Hero({ releases }: HeroProps) {
           {/* Floating Liquid Glass live telemetry badge */}
           <div className="liquid-glass absolute bottom-6 right-0 z-20 hidden items-center gap-3 rounded-2xl px-4 py-2.5 sm:flex">
             <div className="flex h-5 items-end gap-0.5">
-              <span className="animate-eq-1 h-full w-1 rounded-full bg-gradient-to-t from-rose-500 to-fuchsia-400" />
-              <span className="animate-eq-2 h-full w-1 rounded-full bg-gradient-to-t from-fuchsia-500 to-sky-400" />
-              <span className="animate-eq-3 h-full w-1 rounded-full bg-gradient-to-t from-rose-500 to-amber-300" />
-              <span className="animate-eq-4 h-full w-1 rounded-full bg-gradient-to-t from-sky-400 to-purple-400" />
+              <span className="animate-eq-1 h-full w-1 rounded-full bg-gradient-to-t from-zinc-500 to-[#f5f5f7]" />
+              <span className="animate-eq-2 h-full w-1 rounded-full bg-gradient-to-t from-[#a69276] to-[#efe3d2]" />
+              <span className="animate-eq-3 h-full w-1 rounded-full bg-gradient-to-t from-zinc-400 to-[#d8c7b0]" />
+              <span className="animate-eq-4 h-full w-1 rounded-full bg-gradient-to-t from-[#b8a388] to-white" />
             </div>
             <div>
               <div className="text-[11px] font-semibold text-white">

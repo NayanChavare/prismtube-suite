@@ -16,7 +16,7 @@ export function DownloadSection({ releases }: DownloadSectionProps) {
           className="pointer-events-none absolute -bottom-24 left-1/2 h-72 w-[720px] -translate-x-1/2 rounded-full blur-[120px]"
           style={{
             background:
-              'radial-gradient(circle, rgba(250,45,72,0.22) 0%, rgba(168,85,247,0.18) 50%, transparent 100%)',
+              'radial-gradient(circle, rgba(216,199,176,0.16) 0%, rgba(212,212,216,0.08) 50%, transparent 100%)',
           }}
         />
 

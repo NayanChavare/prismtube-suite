@@ -3,15 +3,20 @@
 @layer base {
   :root {
     --font-sans: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif;
-    --glass-edge: rgba(255, 255, 255, 0.11);
-    --glass-edge-strong: rgba(255, 255, 255, 0.22);
-    --accent-red: #FA2D48;
+    --bg-canvas: #060708;
+    --text-primary: #f5f5f7;
+    --text-secondary: #a1a1aa;
+    --accent-champagne: #d8c7b0;
+    --accent-champagne-soft: rgba(216, 199, 176, 0.16);
+    --accent-emerald: #34d399;
+    --glass-edge: rgba(255, 255, 255, 0.1);
+    --glass-edge-strong: rgba(232, 217, 197, 0.26);
   }
 
   html {
     font-family: var(--font-sans);
-    background-color: #000000;
-    color: #ffffff;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
     overflow-x: clip;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -19,57 +24,58 @@
 
   body {
     overflow-x: clip;
-    background-color: #000000;
+    background-color: var(--bg-canvas);
   }
 }
 
-/* Subtle architectural grid on deep OLED black */
+/* Subtle architectural grid on deep obsidian-slate */
 .bg-oled-grid {
+  background-color: var(--bg-canvas);
   background-image:
-    radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.05) 0%, transparent 55%),
-    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(216, 199, 176, 0.08) 0%, transparent 60%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.024) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.024) 1px, transparent 1px);
   background-size: 100% 100%, 64px 64px, 64px 64px;
 }
 
-/* Liquid Glass surfaces matching PrismTube & PT Music's Kyant0/backdrop style */
+/* Frosted graphite Liquid Glass surfaces */
 .liquid-glass {
   background: linear-gradient(
     180deg,
-    rgba(30, 30, 36, 0.72) 0%,
-    rgba(14, 14, 18, 0.64) 100%
+    rgba(24, 26, 31, 0.74) 0%,
+    rgba(12, 13, 16, 0.68) 100%
   );
-  backdrop-filter: blur(28px) saturate(175%);
-  -webkit-backdrop-filter: blur(28px) saturate(175%);
+  backdrop-filter: blur(28px) saturate(145%);
+  -webkit-backdrop-filter: blur(28px) saturate(145%);
   box-shadow:
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.16),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.09),
-    0 24px 64px -16px rgba(0, 0, 0, 0.8);
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.14),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 24px 64px -16px rgba(0, 0, 0, 0.85);
 }
 
 .liquid-glass-pill {
-  background: rgba(255, 255, 255, 0.065);
-  backdrop-filter: blur(20px) saturate(160%);
-  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  background: rgba(255, 255, 255, 0.055);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
   box-shadow:
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.16),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.11);
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.14),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.1);
 }
 
 .liquid-glass-pill:hover {
-  background: rgba(255, 255, 255, 0.12);
+  background: rgba(216, 199, 176, 0.11);
   box-shadow:
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.25),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.22);
+    inset 0 1px 0 0 rgba(232, 217, 197, 0.28),
+    inset 0 0 0 1px rgba(216, 199, 176, 0.24);
 }
 
 .device-frame {
   position: relative;
-  background: linear-gradient(155deg, #2d2d34 0%, #101013 48%, #222228 100%);
+  background: linear-gradient(155deg, #323339 0%, #111216 48%, #25262b 100%);
   box-shadow:
     0 45px 110px -20px rgba(0, 0, 0, 0.95),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.18),
-    inset 0 1px 2px rgba(255, 255, 255, 0.25);
+    inset 0 0 0 1px rgba(255, 255, 255, 0.16),
+    inset 0 1px 2px rgba(232, 217, 197, 0.22);
 }
 
 .device-frame::after {
@@ -80,8 +86,8 @@
   pointer-events: none;
   background: linear-gradient(
     125deg,
-    rgba(255, 255, 255, 0.14) 0%,
-    rgba(255, 255, 255, 0.03) 22%,
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(216, 199, 176, 0.04) 22%,
     transparent 48%
   );
 }

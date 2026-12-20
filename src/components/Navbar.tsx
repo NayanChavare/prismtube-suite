@@ -26,7 +26,7 @@ export function Navbar() {
           </span>
           <span className="hidden sm:inline">PrismTube</span>
           <span className="hidden items-center gap-1 rounded-full bg-white/8 px-2 py-0.5 text-[11px] font-medium text-white/70 md:inline-flex">
-            <Sparkles className="size-3 text-rose-400" />
+            <Sparkles className="size-3 text-[#d8c7b0]" />
             Suite
           </span>
         </a>

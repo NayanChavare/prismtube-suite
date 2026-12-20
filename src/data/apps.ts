@@ -45,8 +45,8 @@ export const APPS: Record<AppId, AppDefinition> = {
     repoSlug: 'NayanChavare/PrismTube',
     repoUrl: 'https://github.com/NayanChavare/PrismTube',
     logoSrc: './images/prismtube-logo.png',
-    accentGradient: 'from-rose-400 via-pink-500 to-red-500',
-    glowColor: 'rgba(250, 45, 72, 0.34)',
+    accentGradient: 'from-[#f5f5f7] via-[#e4e4e7] to-[#a1a1aa]',
+    glowColor: 'rgba(212, 212, 216, 0.16)',
     badgeText: 'YouTube Video Client',
     highlights: [
       'Morphe TV_SABR stream spoofing & ad-free playback',
@@ -93,8 +93,8 @@ export const APPS: Record<AppId, AppDefinition> = {
     repoSlug: 'NayanChavare/PrismTube-Music',
     repoUrl: 'https://github.com/NayanChavare/PrismTube-Music',
     logoSrc: './images/ptmusic-logo.png',
-    accentGradient: 'from-sky-400 via-fuchsia-400 to-rose-400',
-    glowColor: 'rgba(168, 85, 247, 0.34)',
+    accentGradient: 'from-[#f5f5f7] via-[#e4d5c0] to-[#b89f80]',
+    glowColor: 'rgba(216, 199, 176, 0.2)',
     badgeText: 'YouTube Music Client',
     highlights: [
       'Word-synced, romanized & translated lyrics from 10+ providers',
@@ -151,7 +151,7 @@ export const SCREENSHOTS: ScreenshotItem[] = [
       'Immersive artwork fading seamlessly into adaptive dynamic gradients with Cast & device output controls.',
     src: './images/ptm-now-playing.webp',
     tag: 'Now Playing',
-    glow: 'rgba(217, 119, 6, 0.28)',
+    glow: 'rgba(216, 199, 176, 0.18)',
   },
   {
     id: 'ptm-lyrics',
@@ -161,7 +161,7 @@ export const SCREENSHOTS: ScreenshotItem[] = [
       'Blurred artwork backdrop with Apple-inspired line focus, multi-provider sync, and instant translation.',
     src: './images/ptm-lyrics.webp',
     tag: 'Synced Lyrics',
-    glow: 'rgba(180, 83, 9, 0.28)',
+    glow: 'rgba(198, 176, 146, 0.18)',
   },
   {
     id: 'pt-watch',
@@ -171,7 +171,7 @@ export const SCREENSHOTS: ScreenshotItem[] = [
       'Frosted overlay controls, 0.5x–3x playback speed, multi-language audio tracks, looping, and instant fullscreen.',
     src: './images/pt-watch.webp',
     tag: 'Video Player',
-    glow: 'rgba(250, 45, 72, 0.26)',
+    glow: 'rgba(212, 212, 216, 0.16)',
   },
   {
     id: 'ptm-home',
@@ -181,7 +181,7 @@ export const SCREENSHOTS: ScreenshotItem[] = [
       'Real-time backdrop blur & lens refraction across the floating miniplayer and 5-tab navigation dock.',
     src: './images/ptm-home.webp',
     tag: 'PT Music Home',
-    glow: 'rgba(168, 85, 247, 0.28)',
+    glow: 'rgba(163, 184, 172, 0.18)',
   },
   {
     id: 'pt-search',
@@ -191,7 +191,7 @@ export const SCREENSHOTS: ScreenshotItem[] = [
       'Frosted filter pills for Videos, Shorts, Channels, and Playlists above a floating miniplayer.',
     src: './images/pt-search.webp',
     tag: 'PrismTube Search',
-    glow: 'rgba(244, 63, 94, 0.25)',
+    glow: 'rgba(228, 228, 231, 0.14)',
   },
   {
     id: 'ptm-radio',
@@ -201,7 +201,7 @@ export const SCREENSHOTS: ScreenshotItem[] = [
       'Supermix, Discover Mix, My Mixes, and mood-curated stations ready with one tap.',
     src: './images/ptm-radio.webp',
     tag: 'Radio & Mixes',
-    glow: 'rgba(56, 189, 248, 0.25)',
+    glow: 'rgba(208, 198, 182, 0.16)',
   },
 ];
 

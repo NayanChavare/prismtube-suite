@@ -14,21 +14,21 @@ const OUTPUT_MODES = [
     label: 'USB Direct',
     pill: 'libusb Driver',
     detail: 'Bit-perfect output directly to your USB DAC with hardware DAC volume control.',
-    accent: 'from-sky-500/35 via-indigo-500/20 to-transparent',
+    accent: 'from-[#d8c7b0]/22 via-zinc-300/8 to-transparent',
   },
   {
     id: 'dap-exclusive',
     label: 'DAP Exclusive',
     pill: 'AAudio Direct',
     detail: 'Exclusive high-resolution path to built-in digital audio player DACs.',
-    accent: 'from-fuchsia-500/35 via-purple-500/20 to-transparent',
+    accent: 'from-zinc-200/18 via-stone-400/10 to-transparent',
   },
   {
     id: 'usb-android',
     label: 'USB Android',
     pill: 'Android 14+',
     detail: 'Native Android bit-perfect mixer routing without system resampling.',
-    accent: 'from-rose-500/35 via-amber-500/20 to-transparent',
+    accent: 'from-emerald-300/16 via-[#d8c7b0]/10 to-transparent',
   },
 ];
 
@@ -44,12 +44,12 @@ export function InteractiveShowcase() {
         <div className="liquid-glass relative min-w-0 overflow-hidden rounded-[32px] p-6 sm:p-8">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -left-16 -top-16 size-72 rounded-full bg-amber-500/15 blur-3xl"
+            className="pointer-events-none absolute -left-16 -top-16 size-72 rounded-full bg-[#d8c7b0]/12 blur-3xl"
           />
 
           <div className="relative flex items-center justify-between gap-3">
             <span className="liquid-glass-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-semibold text-white/85">
-              <Sparkles className="size-3 text-amber-300" />
+              <Sparkles className="size-3 text-[#d8c7b0]" />
               Interactive Lyrics Preview
             </span>
             <span className="text-[11px] font-medium text-white/50">Tap any line</span>
@@ -77,17 +77,17 @@ export function InteractiveShowcase() {
 
           <div className="relative mt-5 grid grid-cols-3 gap-2.5">
             <div className="rounded-2xl bg-white/[0.04] p-3 ring-1 ring-white/10">
-              <Usb className="size-4 text-sky-400" />
+              <Usb className="size-4 text-[#d8c7b0]" />
               <div className="mt-2 text-xs font-semibold text-white">USB Direct</div>
               <div className="text-[11px] text-white/50">Bit-perfect DAC</div>
             </div>
             <div className="rounded-2xl bg-white/[0.04] p-3 ring-1 ring-white/10">
-              <Waves className="size-4 text-fuchsia-400" />
+              <Waves className="size-4 text-zinc-200" />
               <div className="mt-2 text-xs font-semibold text-white">Crossfade</div>
               <div className="text-[11px] text-white/50">0–12s smooth mix</div>
             </div>
             <div className="rounded-2xl bg-white/[0.04] p-3 ring-1 ring-white/10">
-              <Sliders className="size-4 text-rose-400" />
+              <Sliders className="size-4 text-emerald-300/90" />
               <div className="mt-2 text-xs font-semibold text-white">7-Band EQ</div>
               <div className="text-[11px] text-white/50">Dynamic Tone Pad</div>
             </div>
@@ -98,7 +98,7 @@ export function InteractiveShowcase() {
         <div className="liquid-glass relative flex min-w-0 flex-col justify-between overflow-hidden rounded-[32px] p-6 sm:p-8">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -right-16 -bottom-16 size-72 rounded-full bg-sky-500/18 blur-3xl"
+            className="pointer-events-none absolute -right-16 -bottom-16 size-72 rounded-full bg-zinc-300/10 blur-3xl"
           />
 
           <div className="relative">
@@ -163,7 +163,7 @@ export function InteractiveShowcase() {
                 max={12}
                 value={crossfade}
                 onChange={(e) => setCrossfade(Number(e.target.value))}
-                className="h-1.5 w-full cursor-pointer accent-white"
+                className="h-1.5 w-full cursor-pointer accent-[#d8c7b0]"
               />
             </div>
           </div>

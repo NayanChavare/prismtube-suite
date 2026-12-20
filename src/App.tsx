@@ -13,7 +13,7 @@ export function App() {
   const { releases } = useGitHubReleases();
 
   return (
-    <div className="bg-oled-grid min-h-screen overflow-x-clip bg-black text-white">
+    <div className="bg-oled-grid min-h-screen overflow-x-clip bg-[#060708] text-[#f5f5f7]">
       <Navbar />
       <main>
         <Hero releases={releases} />
